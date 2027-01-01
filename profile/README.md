@@ -34,6 +34,9 @@ Turns voice memos and podcasts into text on your own machine. Nothing is uploade
 <br><br>
 <b><a href="https://github.com/closeofbusiness/imap-to-gmail-sync">imap-to-gmail-sync</a></b><br>
 Brings mail from any IMAP mailbox into Gmail, replacing Gmail's retired POP import.
+<br><br>
+<b><a href="https://github.com/closeofbusiness/issuer-filings-downloader">issuer-filings-downloader</a></b><br>
+Finds and downloads annual reports and bond prospectuses from public registers and issuers' own websites.
 </td>
 </tr>
 </table>
@@ -51,7 +54,7 @@ Brings mail from any IMAP mailbox into Gmail, replacing Gmail's retired POP impo
 - **No money is made from it.** The work is non-commercial and not for profit. Nothing is sold, and there are no fees, subscriptions, sponsors or advertising.
 - **It is not investment research.** It has not been prepared under the rules that apply to investment research, and no regulated firm produced or approved it.
 - **It makes no recommendations.** Nothing here is investment, financial, legal, accounting or tax advice, or an offer, solicitation or recommendation to buy, sell or hold any asset. Forecasts are research exercises and may be wrong.
-- **It is open.** The write-ups in Market Plumbing and Productive Bubbles are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the two tools are under the MIT licence. Third-party data, quotations and names stay with their owners and keep their own terms. Naming anyone implies no affiliation or endorsement.
+- **It is open.** The write-ups in Market Plumbing and Productive Bubbles are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the three tools are under the MIT licence. Third-party data, quotations and names stay with their owners and keep their own terms. Naming anyone implies no affiliation or endorsement.
 - **It comes without warranty.** AI models do much of the work and make mistakes, and public data can be revised or wrong. To the fullest extent the law allows, no liability is accepted for any use of the material.
 
 It is published for academic interest and entertainment. Do not base decisions about money on it; take your own professional advice. The [full disclaimer](https://github.com/closeofbusiness/market-plumbing/blob/main/DISCLAIMER.md) for Market Plumbing has the details.
